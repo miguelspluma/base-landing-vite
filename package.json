@@ -1,0 +1,21 @@
+{
+  "name": "App",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "author":"Miguel Angel Suarez Pluma",
+  "email":"miguel.buny@gmail.com",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "img":"node scripts/imagenes.mjs"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2",
+    "sharp": "^0.35.6",
+    "svgo": "^4.1.0",
+    "vite": "^8.4.0",
+    "vite-plugin-image-optimizer": "^2.0.3"
+  }
+}

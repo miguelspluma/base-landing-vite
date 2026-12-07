@@ -21,3 +21,9 @@ body {
     font-family: v.$fuente-primaria;
     background-color: v.$cuarto;
 }
+
+.contenedor{
+    width: 120rem;
+    margin: 0 auto;
+    max-width: 90%;
+}

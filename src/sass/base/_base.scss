@@ -1,7 +1,23 @@
 @use 'variables' as v;
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 
-body{
-    
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    font-size: 62.5%;
+    /* 1rem = 10px */
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: v.$fuente-primaria;
     background-color: v.$cuarto;
 }

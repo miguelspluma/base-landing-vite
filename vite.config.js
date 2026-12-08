@@ -12,6 +12,12 @@ export default defineConfig({
   css: {
 
     devSourcemap: true,
+
+    preprocessorOptions: {
+      scss: {
+        loadPaths: ['./src/sass']
+      }
+    }
   },
   plugins: [
     ViteImageOptimizer({
